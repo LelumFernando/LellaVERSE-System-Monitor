@@ -23,7 +23,7 @@ jobs:
           arch: x64
 
       - name: Setup Inno Setup
-        uses: BrahimBou/setup-inno-setup@v1.1.0
+        uses: Minionguyjpro/Inno-Setup-Action@v1.2.2
 
       - name: Compile Standalone Native Executable
         run: |
